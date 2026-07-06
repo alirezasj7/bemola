@@ -5,7 +5,7 @@ This repository contains a ping reduction service.
 ## Files
 
 - `ping-reduction-configs.txt`: Place ping reduction settings.
-
+https://raw.githubusercontent.com/alirezasj7/bemola/refs/heads/main/ping-reduction-configs.txt
 ## Description
 
 This service is designed to optimize connectivity and reduce latency.
