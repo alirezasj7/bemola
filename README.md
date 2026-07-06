@@ -1,12 +1,20 @@
 # FastLisk
 
-این ریپازیتوری شامل سرویس کاهش پینگ لیسک است.
+This repository contains a ping reduction service for Lisk.
 
-## فایل‌ها
-لینک فایل متنی را کلاینت مناسب یاز کنید.
+## Files
 
-## توضیحات
+- `ping-reduction-configs.txt`: Place ping reduction settings and hysteria2 configuration files here.
 
-این سرویس به منظور بهینه‌سازی اتصال و کاهش تأخیر طراحی شده است.
+## Description
 
-برای بهبود عملکرد، از سرورهای نزدیک به موقعیت مکانی خود استفاده کنید.
+This service is designed to optimize connectivity and reduce latency.
+
+## Usage
+
+1. Open `ping-reduction-configs.txt`.
+2. Use the hysteria2 configurations for the ping reduction service.
+3. For better performance, use servers that are close to your physical location.
+
+Telegram link:
+@fastlisek
